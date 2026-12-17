@@ -1,0 +1,31 @@
+{
+  "name": "nexa-completo",
+  "version": "5.0.0",
+  "description": "Nexa Completo V5 - Administracion, juegos, IA, multimedia y herramientas avanzadas para WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node harness5/ejecutar_pruebas.js",
+    "test:qr": "node --test harness5/test_qr.cjs",
+    "test:encuestas": "node --test harness5/test_encuestas.cjs",
+    "test:interaccion": "node --test harness5/test_interaccion.cjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.2",
+    "dotenv": "^16.6.1",
+    "ffmpeg-static": "^5.3.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "qrcode": "1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.0.2": true,
+    "ffmpeg-static@5.3.0": true,
+    "protobufjs@7.6.6": true
+  },
+  "license": "MIT"
+}
